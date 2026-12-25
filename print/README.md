@@ -2,7 +2,7 @@
 
 [العربية](README.ar.md)
 
-Two ready-to-print PDF files, A4, 47 pages each:
+Two ready-to-print PDF files, A4, about 48 pages each:
 
 | File | Language |
 |---|---|

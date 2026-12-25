@@ -29,7 +29,7 @@ from weasyprint import HTML
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "print"
 IMAGES = ROOT / "docs" / "images"
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 DATE = "2026-12-25"
 
 # Pages in the pack, in order. Paths are the English names; Arabic adds .ar.

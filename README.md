@@ -23,7 +23,7 @@
 
 ## Start in 2 minutes (no install)
 
-1. **Download the print pack:** [English PDF](print/ot-ir-playbooks-ksa-en.pdf) or [Arabic PDF](print/ot-ir-playbooks-ksa-ar.pdf). On the file page, click the download button. Each pack has 47 A4 pages: the guides, six playbooks, sector pages, three exercises, the templates and filled examples.
+1. **Download the print pack:** [English PDF](print/ot-ir-playbooks-ksa-en.pdf) or [Arabic PDF](print/ot-ir-playbooks-ksa-ar.pdf). On the file page, click the download button. Each pack has about 48 A4 pages: the guides, six playbooks, sector pages, three exercises, the templates and filled examples.
 2. **Read two pages:** [the basics](start-here/01-ot-ir-basics.md) and [the golden rules](start-here/02-golden-rules.md). Together they take about 10 minutes.
 3. **Print the playbooks that fit your site** and keep them in the control room.
 
@@ -95,21 +95,29 @@ If more than one fits, start with the one nearest the top: a safety system alway
 
 ## How to use it at your site, step by step
 
-| When | What to do | Pages to use |
-|---|---|---|
-| Day 1 | Read the basics, the golden rules and the NCA page. Find out who in your organization reports to the NCA. | [Start here](start-here/01-ot-ir-basics.md) |
-| Week 1 | Fill in the contact sheet. Walk through each playbook with operations and the OT engineer, and replace the generic words with your site's details (who isolates, where the firewall rule is, your restore order). | [Contact sheet](templates/contact-sheet.md), [playbooks](playbooks/README.md) |
-| Week 2 | Agree your severity levels and internal reporting timeframes, and get them approved. Print the playbooks, golden rules and incident log, and put them in the control room. | [Severity](start-here/04-severity.md), [incident log](templates/incident-log.md) |
-| Month 1 | Run the tabletop exercise for your sector. Write down the gaps and turn them into actions. | [Tabletop](tabletop/README.md), [after action report](templates/after-action-report.md) |
-| Every 6 months | Check the phone numbers, run another exercise, and update the playbooks with what you learned. | All |
+1. **Day 1:** Read the basics, the golden rules and the NCA page. Find out who in your organization reports to the NCA. ([Start here](start-here/01-ot-ir-basics.md))
+2. **Week 1:** Fill in the contact sheet. Walk through each playbook with operations and the OT engineer, and replace the generic words with your site's details (who isolates, where the firewall rule is, your restore order). ([Contact sheet](templates/contact-sheet.md), [playbooks](playbooks/README.md))
+3. **Week 2:** Agree your severity levels and internal reporting timeframes, and get them approved. Print the playbooks, golden rules and incident log, and put them in the control room. ([Severity](start-here/04-severity.md), [incident log](templates/incident-log.md))
+4. **Month 1:** Run the tabletop exercise for your sector. Write down the gaps and turn them into actions. ([Tabletop](tabletop/README.md), [after action report](templates/after-action-report.md))
+5. **Every 6 months:** Check the phone numbers, run another exercise, and update the playbooks with what you learned.
 
 ## See the results without doing anything
 
 Here is what you get. All the pages below come straight from the print packs.
 
-| A playbook page | The golden rules | A tabletop exercise | A filled incident log |
-|---|---|---|---|
-| <img src="docs/images/pb-01-en.png" alt="Playbook PB-01 page"> | <img src="docs/images/golden-rules-en.png" alt="Golden rules page"> | <img src="docs/images/tt-03-en.png" alt="Tabletop TT-03 page"> | <img src="docs/images/example-incident-log-en.png" alt="Filled example incident log"> |
+<p align="center">
+  <img width="48%" src="docs/images/pb-01-en.png" alt="Playbook PB-01 page">
+  <img width="48%" src="docs/images/golden-rules-en.png" alt="Golden rules page">
+</p>
+
+<p align="center">A playbook page · The golden rules</p>
+
+<p align="center">
+  <img width="48%" src="docs/images/tt-03-en.png" alt="Tabletop TT-03 page">
+  <img width="48%" src="docs/images/example-incident-log-en.png" alt="Filled example incident log">
+</p>
+
+<p align="center">A tabletop exercise · A filled incident log</p>
 
 - **[Filled examples](examples/README.md):** an incident log and an after action report from one run of the water exercise, so you can see what "good" looks like.
 - **[Control map](mapping/control-map.md):** which ECC and OTCC controls each page supports, ready for an auditor.
@@ -149,9 +157,11 @@ You don't need any of this to use the playbooks.
 - Run the checks before you open a pull request:
 
 ```bash
-python3 scripts/check.py --fix   # rebuilds mapping/control-map.md, then checks
+# checks the pages and rebuilds the control map
+python3 scripts/check.py --fix
 npx markdownlint-cli2 "**/*.md"
-python3 scripts/build_print.py   # rebuilds the PDFs in print/ and the images in docs/images/
+# rebuilds the PDFs and preview images
+python3 scripts/build_print.py
 ```
 
 Found a mistake, or want a new playbook? [Open an issue](https://github.com/abbashuss95/ot-ir-playbooks-ksa/issues/new/choose). The forms ask only a few questions.

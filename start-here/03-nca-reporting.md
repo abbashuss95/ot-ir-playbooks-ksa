@@ -13,13 +13,30 @@
 
 ## Where each duty comes from
 
-| Source | What it says (summary) | Control |
-|---|---|---|
-| NCA ECC-2:2024, subdomain 2-13 *Cybersecurity Incident and Threat Management* | Incident and threat management must include: incident response plans and escalation procedures; incident classification; **reporting cybersecurity incidents to the NCA**; **sharing incident notifications, threat intelligence, indicators of compromise and incident reports with the NCA**; collecting and handling threat intelligence feeds. | ECC 2-13-3-1 to ECC 2-13-3-5 |
-| NCA OTCC-1:2022, subdomain 2-12 *Cybersecurity Incident and Threat Management* | OT incident response aligned with the organization's plans, formal response and root cause analysis, a restore sequence, a communications plan, SIS and OT recovery, training, simulation exercises and OT threat intelligence. | OTCC 2-12-1-1 to OTCC 2-12-1-8 |
-| NCA OTCC-1:2022, subdomain 3-1 *Resilience aspects of BCM* | Minimum operations, OT in BCP/BIA/RTO/RPO and disaster recovery, failing to a safe state, recovery tests and tabletop exercises. | OTCC 3-1-1-1 to OTCC 3-1-1-6 |
-| NCA *Cybersecurity Incident and Threat Management Standard* template (Arabic) | A template an organization fills in. It classifies incidents into four severity levels (very high, high, medium, low) and asks the organization to set specific timeframes for reporting to the NCA and to meet them. It gives no fixed numbers. | Template for ECC 2-13 |
-| NCA *Cybersecurity Violations Classification and Corresponding Penalties* | The NCA ran a public consultation on this document in June and July 2026, under Royal Decree M/117. A law firm summary from December 2026 says that failing to report risks, threats or breaches to the NCA immediately and directly is classed as a violation with a fine. We have not read the final official text, so check it yourself. | Not a control |
+### NCA ECC-2:2024, subdomain 2-13 *Cybersecurity Incident and Threat Management*
+
+- **Summary:** Incident and threat management must include: incident response plans and escalation procedures; incident classification; **reporting cybersecurity incidents to the NCA**; **sharing incident notifications, threat intelligence, indicators of compromise and incident reports with the NCA**; collecting and handling threat intelligence feeds.
+- **Control:** ECC 2-13-3-1 to ECC 2-13-3-5
+
+### NCA OTCC-1:2022, subdomain 2-12 *Cybersecurity Incident and Threat Management*
+
+- **Summary:** OT incident response aligned with the organization's plans, formal response and root cause analysis, a restore sequence, a communications plan, SIS and OT recovery, training, simulation exercises and OT threat intelligence.
+- **Control:** OTCC 2-12-1-1 to OTCC 2-12-1-8
+
+### NCA OTCC-1:2022, subdomain 3-1 *Resilience aspects of BCM*
+
+- **Summary:** Minimum operations, OT in BCP/BIA/RTO/RPO and disaster recovery, failing to a safe state, recovery tests and tabletop exercises.
+- **Control:** OTCC 3-1-1-1 to OTCC 3-1-1-6
+
+### NCA *Cybersecurity Incident and Threat Management Standard* template (Arabic)
+
+- **Summary:** A template an organization fills in. It classifies incidents into four severity levels (very high, high, medium, low) and asks the organization to set specific timeframes for reporting to the NCA and to meet them. It gives no fixed numbers.
+- **Control:** Template for ECC 2-13
+
+### NCA *Cybersecurity Violations Classification and Corresponding Penalties*
+
+- **Summary:** The NCA ran a public consultation on this document in June and July 2026, under Royal Decree M/117. A law firm summary from December 2026 says that failing to report risks, threats or breaches to the NCA immediately and directly is classed as a violation with a fine. We have not read the final official text, so check it yourself.
+- **Control:** Not a control
 
 How this repository links each playbook step to these controls: [mapping/control-map.md](../mapping/control-map.md).
 

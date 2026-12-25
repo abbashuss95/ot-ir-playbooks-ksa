@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 (2026-12-25)
+
+- Easier to read on a phone: the severity levels, the NCA sources, the tabletop list, the site plan and the preview images no longer use wide tables.
+- Arabic pages display right to left on GitHub.
+- Clearer diagrams: the five steps side by side, and a one-question playbook chooser.
+
 ## 0.2.0 (2026-12-25)
 
 - Print packs: ready-to-print PDFs in English and Arabic (47 A4 pages each), built by `scripts/build_print.py`.

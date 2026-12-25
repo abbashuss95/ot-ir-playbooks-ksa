@@ -27,11 +27,9 @@ flowchart LR
 
 ## Scenarios
 
-| ID | Sector | Scenario | Playbooks practiced |
-|---|---|---|---|
-| TT-01 | Oil and gas | [Pipeline SCADA and vendor access](TT-01-oil-gas-pipeline.md) | PB-04, PB-02, PB-05 |
-| TT-02 | Electricity | [Unknown device in a substation](TT-02-electricity-substation.md) | PB-03, PB-02 |
-| TT-03 | Water | [Ransomware at a desalination plant](TT-03-water-desalination.md) | PB-01, PB-06 |
+- **TT-01 (Oil and gas):** [Pipeline SCADA and vendor access](TT-01-oil-gas-pipeline.md). Playbooks practiced: PB-04, PB-02, PB-05.
+- **TT-02 (Electricity):** [Unknown device in a substation](TT-02-electricity-substation.md). Playbooks practiced: PB-03, PB-02.
+- **TT-03 (Water):** [Ransomware at a desalination plant](TT-03-water-desalination.md). Playbooks practiced: PB-01, PB-06.
 
 All companies, sites, names and events in the scenarios are made up.
 
