@@ -1,0 +1,11 @@
+config:
+  default: true
+  MD013: false        # long lines are fine in prose and tables
+  MD024:
+    siblings_only: true
+  MD033:
+    allowed_elements: [h1, p, a, b, br, img]
+  MD041: false        # README starts with an HTML title
+  MD060: false        # table pipe spacing
+ignores:
+  - "node_modules/**"

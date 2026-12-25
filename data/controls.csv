@@ -1,0 +1,180 @@
+framework,id,title
+OTCC,1-1-1,"Document, approve and implement OT/ICS-specific cybersecurity policies and procedures"
+OTCC,1-1-2,Base OT/ICS policies on vendor recommendations and secure configuration guidance
+OTCC,1-1-3,Review OT/ICS policies periodically and after risk or organizational changes
+OTCC,1-2-1,Define and assign OT/ICS cybersecurity roles and responsibilities
+OTCC,1-2-1-1,Approved RACI matrix for OT/ICS cybersecurity without conflicts of interest
+OTCC,1-2-1-2,Cybersecurity function holds the cybersecurity roles for OT/ICS assets
+OTCC,1-3-1,Establish an OT/ICS cybersecurity risk management methodology and assessments
+OTCC,1-3-1-1,Integrate OT/ICS cyber risk management with process safety risk management
+OTCC,1-3-1-2,"Run risk assessments periodically, including third-party and regulatory changes"
+OTCC,1-3-1-3,Record OT/ICS cyber risks in the organizational risk register
+OTCC,1-3-1-4,Assign each OT/ICS facility a level using the approved method
+OTCC,1-3-1-5,Include qualitative cyber risk analysis in Process Hazard Analysis (PHA)
+OTCC,1-3-1-6,Document and approve justification for requirements that cannot be implemented
+OTCC,1-3-1-7,"Define, approve and reassess compensating controls for accepted risks"
+OTCC,1-4-1,Embed cybersecurity requirements in OT/ICS project management
+OTCC,1-4-1-1,Cover cybersecurity across the whole project lifecycle
+OTCC,1-4-1-2,Include cybersecurity checks in acceptance and integration testing (FAT/SAT)
+OTCC,1-4-1-3,Apply secure-by-design principles to OT/ICS architecture
+OTCC,1-4-1-4,Protect development and test environments
+OTCC,1-4-2,Review project cybersecurity requirements and their effectiveness periodically
+OTCC,1-5-1,"Define, document and approve cybersecurity requirements for OT/ICS change management"
+OTCC,1-5-2,Implement change management cybersecurity requirements
+OTCC,1-5-3,Change management cybersecurity requirements to include the following
+OTCC,1-5-3-1,Cover cybersecurity throughout the change lifecycle
+OTCC,1-5-3-2,Validate changes in a separate environment before production
+OTCC,1-5-3-3,Validate replacement devices for cybersecurity before operational use
+OTCC,1-5-3-4,Restrict and control emergency or exceptional changes
+OTCC,1-5-3-5,Detect configuration and asset changes automatically
+OTCC,1-5-4,Review change management cybersecurity requirements periodically
+OTCC,1-6-1,Cybersecurity function reviews OTCC implementation at least annually
+OTCC,1-6-2,Independent party reviews OTCC implementation at least every three years
+OTCC,1-7-1,Screen or vet personnel before granting OT/ICS access
+OTCC,1-7-2,Review HR cybersecurity requirements periodically
+OTCC,1-8-1,Awareness program covers secure and safe interaction with OT/ICS assets
+OTCC,1-8-2,Training program for OT/ICS personnel to include the following
+OTCC,1-8-2-1,Role-specific OT/ICS cybersecurity training and qualifications
+OTCC,1-8-2-2,Encourage participation in specialized OT security groups and organizations
+OTCC,2-1-1,OT/ICS asset management requirements to include the following
+OTCC,2-1-1-1,Maintain an electronic OT/ICS asset inventory and review it periodically
+OTCC,2-1-1-2,Collect asset inventory information automatically
+OTCC,2-1-1-3,Store the asset inventory securely
+OTCC,2-1-1-4,Identify asset owners and involve them across the inventory lifecycle
+OTCC,2-1-1-5,Document and approve a criticality rating for every asset
+OTCC,2-1-2,Review asset management requirements periodically
+OTCC,2-2-1,OT/ICS identity and access management requirements to include the following
+OTCC,2-2-1-1,Manage OT/ICS identities centrally and separately from IT
+OTCC,2-2-1-2,Manage service accounts securely and separately from interactive logins
+OTCC,2-2-1-3,"Change, disable or remove default credentials"
+OTCC,2-2-1-4,"Manage session authenticity, account lockout and timeouts"
+OTCC,2-2-1-5,Prevent automatic disabling or removal of OT/ICS service accounts (monitoring systems excepted)
+OTCC,2-2-1-6,Require dual approval and explicit elevation for sensitive actions
+OTCC,2-2-1-7,"Restrict, risk-assess, protect with MFA and monitor remote access"
+OTCC,2-2-1-8,Enforce strong password standards
+OTCC,2-2-1-9,Store OT asset passwords in a secure mechanism
+OTCC,2-2-1-10,"Review access after incidents, role changes or architecture changes"
+OTCC,2-2-1-11,Revoke access as soon as it is no longer needed
+OTCC,2-2-2,Review identity and access management requirements periodically
+OTCC,2-3-1,OT/ICS system protection requirements to include the following
+OTCC,2-3-1-1,Keep malware and advanced threat protection up to date
+OTCC,2-3-1-2,Review and harden security configurations periodically
+OTCC,2-3-1-3,Apply patches and upgrades periodically per vendor guidance
+OTCC,2-3-1-4,Apply least privilege and least functionality
+OTCC,2-3-1-5,"Keep SIS controllers in the correct, tamper-resistant operating mode"
+OTCC,2-3-1-6,Use application allowlisting or equivalent controls
+OTCC,2-3-1-7,"Dedicate, segment and harden engineering workstations and HMIs"
+OTCC,2-3-1-8,Scan external media in an isolated environment before use
+OTCC,2-3-1-9,Restrict external media in production unless securely managed
+OTCC,2-3-1-10,Protect logs and critical files from tampering or deletion
+OTCC,2-3-1-11,"Detect and analyze unauthorized software, scripts and changes"
+OTCC,2-3-1-12,Detect and analyze new sessions and command execution
+OTCC,2-3-1-13,Detect and analyze direct communication with external hosts
+OTCC,2-3-2,Review system protection requirements periodically
+OTCC,2-4-1,OT/ICS network security requirements to include the following
+OTCC,2-4-1-1,Segment the OT/ICS environment logically or physically from other networks
+OTCC,2-4-1-2,Segment zones by level and route traffic through choke points
+OTCC,2-4-1-3,Segment Safety Instrumented Systems from other OT/ICS networks
+OTCC,2-4-1-4,Restrict wireless and use it only when secured
+OTCC,2-4-1-5,Segment wireless networks from OT/ICS networks
+OTCC,2-4-1-6,"Minimize communications, services and connections between zones"
+OTCC,2-4-1-7,Do not expose remote authentication or access services on external-facing hosts
+OTCC,2-4-1-8,Expose only authorized business-critical services to OT networks; limit vulnerable services
+OTCC,2-4-1-9,Route corporate-to-OT access through a hardened jump host in a DMZ
+OTCC,2-4-1-10,"Connect DMZ remote access only when needed, with MFA and session recording"
+OTCC,2-4-1-11,Use proxies for all machine-to-machine traffic between corporate and OT zones
+OTCC,2-4-1-12,Use dedicated gateways between OT and corporate networks
+OTCC,2-4-1-13,Host systems that need corporate services in a dedicated DMZ
+OTCC,2-4-1-14,Restrict industrial protocols and ports to the minimum needed
+OTCC,2-4-1-15,Use vendor-certified patches tested in a separate environment first
+OTCC,2-4-1-16,"Document and maintain network architecture, data flows and dependencies"
+OTCC,2-4-2,Review network security requirements periodically
+OTCC,2-5-1,Mobile device security requirements to include the following
+OTCC,2-5-1-1,Restrict mobile device use with risk assessment and time-limited approval
+OTCC,2-5-1-2,"Harden, patch and scan mobile devices; use them only as intended"
+OTCC,2-5-1-3,Allow only approved mobile devices to connect to OT
+OTCC,2-5-1-4,Manage mobile devices centrally (MDM)
+OTCC,2-5-1-5,Encrypt mobile devices that access OT assets
+OTCC,2-5-2,Review mobile device security requirements periodically
+OTCC,2-6-1,OT/ICS data protection requirements to include the following
+OTCC,2-6-1-1,Protect data at rest and in transit according to classification
+OTCC,2-6-1-2,Use data leakage prevention for classified data
+OTCC,2-6-1-3,Securely wipe OT asset data before decommissioning
+OTCC,2-6-1-4,Limit and strictly control use of OT data outside production
+OTCC,2-6-2,Review data protection requirements periodically
+OTCC,2-7-1,Use cryptography in line with the National Cryptographic Standard (NCS-1:2020)
+OTCC,2-7-2,Review cryptography requirements periodically
+OTCC,2-8-1,OT/ICS backup requirements to include the following
+OTCC,2-8-1-1,Back up all OT assets to central and offline storage
+OTCC,2-8-1-2,Include critical configurations and engineering files in backups
+OTCC,2-8-1-3,Set backup frequency by asset classification and risk
+OTCC,2-8-1-4,"Secure access to, storage of and transfer of backups and media"
+OTCC,2-8-2,Review backup requirements periodically
+OTCC,2-9-1,OT/ICS vulnerability management requirements to include the following
+OTCC,2-9-1-1,Scope vulnerability assessments to avoid production impact
+OTCC,2-9-1-2,"Remediate critical, high-risk vulnerabilities in a timely way"
+OTCC,2-9-1-3,Assess OT/ICS vulnerabilities periodically
+OTCC,2-9-2,Review vulnerability management requirements periodically
+OTCC,2-10-1,OT/ICS penetration testing requirements to include the following
+OTCC,2-10-1-1,"Cover OT networks in scope, using qualified testers"
+OTCC,2-10-1-2,Avoid production impact or test in an identical environment
+OTCC,2-10-1-3,Run OT/ICS penetration tests periodically
+OTCC,2-10-1-4,Define passive alternatives where active testing could affect production
+OTCC,2-10-2,Review penetration testing requirements periodically
+OTCC,2-11-1,OT/ICS logging and monitoring requirements to include the following
+OTCC,2-11-1-1,Enable event logs and audit trails on all OT assets
+OTCC,2-11-1-2,Detect and log failed access attempts to monitoring systems
+OTCC,2-11-1-3,Review logs and audit trails continuously and in depth
+OTCC,2-11-1-4,Monitor and analyze user behavior (UBA)
+OTCC,2-11-1-5,"Detect program uploads and downloads on OT assets, including SIS"
+OTCC,2-11-1-6,Monitor all remote access sessions
+OTCC,2-11-1-7,Detect and analyze malicious events
+OTCC,2-11-1-8,Alert when new or unauthorized devices connect
+OTCC,2-11-1-9,Tune SIEM alerts with OT threat intelligence
+OTCC,2-11-1-10,Monitor boundary access points and external connections
+OTCC,2-11-2,Review logging and monitoring requirements periodically
+OTCC,2-12-1,OT/ICS incident and threat management requirements to include the following
+OTCC,2-12-1-1,Align OT incident response plans with organizational plans
+OTCC,2-12-1-2,Perform formal incident response and root cause analysis
+OTCC,2-12-1-3,Define the sequence of steps to restore normal operations
+OTCC,2-12-1-4,Establish an incident communications plan
+OTCC,2-12-1-5,Include SIS and OT recovery in response and continuity plans
+OTCC,2-12-1-6,Train all relevant personnel in incident response
+OTCC,2-12-1-7,Run cyber-attack simulation exercises periodically
+OTCC,2-12-1-8,Use threat intelligence to identify TTPs targeting OT
+OTCC,2-12-2,Review incident and threat management requirements periodically
+OTCC,2-13-1,OT/ICS physical security requirements to include the following
+OTCC,2-13-1-1,Keep lists of personnel authorized for sensitive OT locations
+OTCC,2-13-1-2,Use real-time intrusion alarms and surveillance with defined response
+OTCC,2-13-1-3,Monitor physical access points and perimeters continuously
+OTCC,2-13-1-4,Lock cabinets that contain control systems or sensitive assets
+OTCC,2-13-1-5,"Strictly limit physical access to all OT assets, including SIS"
+OTCC,2-13-1-6,Keep visitor access records for restricted OT locations
+OTCC,2-13-1-7,Monitor contractor and vendor work
+OTCC,2-13-1-8,Train security guards on OT physical security duties
+OTCC,2-13-1-9,"Test physical security periodically, e.g. social engineering exercises"
+OTCC,2-13-2,Review physical security requirements periodically
+OTCC,3-1-1,OT/ICS cybersecurity resilience requirements to include the following
+OTCC,3-1-1-1,Define the activities needed to keep minimum OT operations running
+OTCC,3-1-1-2,"Provide redundant OT networks, connections and devices based on risk"
+OTCC,3-1-1-3,"Include OT in BCP, BIA, RTO and RPO"
+OTCC,3-1-1-4,Include OT in the disaster recovery plan
+OTCC,3-1-1-5,Fail to a safe state after cyber-caused failures
+OTCC,3-1-1-6,Test OT recovery plans and run tabletop exercises periodically
+OTCC,3-1-2,Review resilience requirements periodically
+OTCC,4-1-1,OT/ICS third-party cybersecurity requirements to include the following
+OTCC,4-1-1-1,Include cybersecurity requirements across OT procurement
+OTCC,4-1-1-2,"Define requirements for evaluating, selecting and sharing information with third parties"
+OTCC,4-1-1-3,Require vendors to follow a documented secure development lifecycle
+OTCC,4-1-1-4,Assess and audit third-party providers periodically
+OTCC,4-1-2,Review third-party cybersecurity requirements periodically
+ECC,2-13,Cybersecurity Incident and Threat Management (subdomain)
+ECC,2-13-1,"Identify, document and approve incident and threat management requirements"
+ECC,2-13-2,Implement incident and threat management requirements
+ECC,2-13-3,Incident and threat management requirements to include the following
+ECC,2-13-3-1,Incident response plans and escalation procedures
+ECC,2-13-3-2,Incident classification
+ECC,2-13-3-3,Report cybersecurity incidents to the NCA
+ECC,2-13-3-4,"Share incident notifications, threat intelligence, indicators of compromise and incident reports with the NCA"
+ECC,2-13-3-5,Collect and handle threat intelligence feeds
+ECC,2-13-4,Review incident and threat management requirements periodically
