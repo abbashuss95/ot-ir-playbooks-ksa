@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # PB-04 Remote Access مشبوه، بما فيه وصول المورّد
 
 [English](PB-04-suspicious-remote-access.md)
@@ -69,3 +71,5 @@ Logs الـ VPN والـ Jump Host، وتسجيلات الجلسات، وLogs ا
 ## مرتبط
 
 [PB-01 Ransomware](PB-01-ransomware-hmi-ews.ar.md) · [PB-02 تغيير PLC](PB-02-unauthorized-plc-change.ar.md) · [تمرين TT-01 النفط والغاز](../tabletop/TT-01-oil-gas-pipeline.ar.md)
+
+</div>

@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # PB-06 USB أو وسائط خارجية مصابة
 
 [English](PB-06-infected-removable-media.md)
@@ -64,3 +66,5 @@
 ## مرتبط
 
 [PB-01 Ransomware](PB-01-ransomware-hmi-ews.ar.md) · [PB-03 جهاز غريب](PB-03-unknown-device.ar.md)
+
+</div>

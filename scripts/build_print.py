@@ -145,6 +145,8 @@ def preprocess(text: str, lang: str) -> str:
             continue
         if s.startswith(NAV_PREFIXES):
             continue
+        if s in ('<div dir="rtl">', '</div>'):
+            continue  # GitHub-only wrapper; the PDF sets direction itself
         # Task list items -> a printed box.
         line = re.sub(r"^(\s*)- \[ \] ", r"\1- @@BOX@@ ", line)
         line = re.sub(r"^(\s*)- \[x\] ", r"\1- @@TICK@@ ", line)

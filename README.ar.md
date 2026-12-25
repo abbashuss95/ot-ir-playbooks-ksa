@@ -15,6 +15,8 @@
 
 ---
 
+<div dir="rtl">
+
 <p align="center">
   <img src="docs/images/cover-ar.png" width="30%" alt="غلاف ملف الطباعة بالعربي">
   <img src="docs/images/pb-01-ar.png" width="30%" alt="صفحة مطبوعة من الدليل PB-01">
@@ -161,3 +163,5 @@ python3 scripts/build_print.py
 ## الترخيص
 
 المحتوى تحت [CC BY 4.0](LICENSE): تقدر تستخدمه وتعدّله وتنشره، حتى تجاريًا، بشرط تذكر المصدر. وأداة الفحص تحت [رخصة MIT](LICENSE-CODE).
+
+</div>

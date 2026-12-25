@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # المياه والتحلية
 
 [English](water.md)
@@ -38,3 +40,5 @@
 ## تمرين
 
 [تمرين TT-03: Ransomware في محطة تحلية](../tabletop/TT-03-water-desalination.ar.md)
+
+</div>

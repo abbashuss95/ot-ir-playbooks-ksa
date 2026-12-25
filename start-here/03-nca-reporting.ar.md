@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # ٣. الإبلاغ للهيئة الوطنية للأمن السيبراني: وش تقول الضوابط فعلًا
 
 [English](03-nca-reporting.md)
@@ -84,3 +86,5 @@ sequenceDiagram
 - [خبر الهيئة: استطلاع تصنيف المخالفات والعقوبات](https://nca.gov.sa/en/news/cybersecurity-violations-classification-and-corresponding-penalties/)
 
 رجوع: [٢. القواعد الذهبية](02-golden-rules.ar.md) · التالي: [٤. مستويات الحدة](04-severity.ar.md)
+
+</div>

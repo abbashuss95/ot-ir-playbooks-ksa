@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # PB-02 تغيير PLC Logic أو Setpoint غير مصرح أو بدون تفسير
 
 [English](PB-02-unauthorized-plc-change.md)
@@ -75,3 +77,5 @@
 ## مرتبط
 
 [PB-05 نظام السلامة](PB-05-safety-system-sis.ar.md) · [PB-04 Remote Access مشبوه](PB-04-suspicious-remote-access.ar.md) · [تمرين TT-01 النفط والغاز](../tabletop/TT-01-oil-gas-pipeline.ar.md)
+
+</div>

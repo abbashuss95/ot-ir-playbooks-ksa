@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # PB-03 جهاز غريب أو غير مصرح على شبكة OT
 
 [English](PB-03-unknown-device.md)
@@ -70,3 +72,5 @@
 ## مرتبط
 
 [PB-02 تغيير PLC](PB-02-unauthorized-plc-change.ar.md) · [PB-06 وسائط خارجية](PB-06-infected-removable-media.ar.md) · [تمرين TT-02 الكهرباء](../tabletop/TT-02-electricity-substation.ar.md)
+
+</div>

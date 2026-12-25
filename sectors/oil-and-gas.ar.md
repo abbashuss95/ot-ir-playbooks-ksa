@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # النفط والغاز
 
 [English](oil-and-gas.md)
@@ -38,3 +40,5 @@
 ## تمرين
 
 [تمرين TT-01: SCADA خط أنابيب ووصول المورّد](../tabletop/TT-01-oil-gas-pipeline.ar.md)
+
+</div>

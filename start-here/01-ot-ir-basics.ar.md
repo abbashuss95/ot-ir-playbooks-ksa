@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # ١. الاستجابة لحوادث OT بكلام بسيط
 
 [English](01-ot-ir-basics.md)
@@ -52,3 +54,5 @@ flowchart LR
 5. سوّ [تمرين طاولة (Tabletop)](../tabletop/README.ar.md) واحد مع فريقك. ياخذ حوالي ٩٠ دقيقة وما يحتاج غير غرفة وهالصفحات.
 
 التالي: [٢. القواعد الذهبية](02-golden-rules.ar.md)
+
+</div>

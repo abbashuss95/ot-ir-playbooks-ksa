@@ -4,7 +4,7 @@ config:
   MD024:
     siblings_only: true
   MD033:
-    allowed_elements: [h1, p, a, b, br, img]
+    allowed_elements: [h1, p, a, b, br, img, div]
   MD041: false        # README starts with an HTML title
   MD060: false        # table pipe spacing
 ignores:

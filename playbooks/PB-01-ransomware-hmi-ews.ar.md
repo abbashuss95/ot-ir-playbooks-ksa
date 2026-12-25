@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # PB-01 Ransomware أو Wiper على HMI أو Engineering Workstation
 
 [English](PB-01-ransomware-hmi-ews.md)
@@ -82,3 +84,5 @@
 ## مرتبط
 
 [PB-04 Remote Access مشبوه](PB-04-suspicious-remote-access.ar.md) · [PB-06 USB مصاب](PB-06-infected-removable-media.ar.md) · [تمرين TT-03 المياه](../tabletop/TT-03-water-desalination.ar.md)
+
+</div>

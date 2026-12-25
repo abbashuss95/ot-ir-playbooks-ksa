@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # PB-05 اشتباه حادث سيبراني يمس نظام السلامة (SIS)
 
 [English](PB-05-safety-system-sis.md)
@@ -75,3 +77,5 @@ Diagnostics وEvent Logs الـ SIS، وملفات البرنامج قبل ال�
 ## مرتبط
 
 [PB-02 تغيير PLC](PB-02-unauthorized-plc-change.ar.md) · [تمرين TT-01 النفط والغاز](../tabletop/TT-01-oil-gas-pipeline.ar.md)
+
+</div>

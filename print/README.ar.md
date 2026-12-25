@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # ملفات الطباعة
 
 [English](README.md)
@@ -27,3 +29,5 @@
 pip install markdown weasyprint
 python3 scripts/build_print.py
 ```
+
+</div>

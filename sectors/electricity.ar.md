@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # الكهرباء
 
 [English](electricity.md)
@@ -38,3 +40,5 @@
 ## تمرين
 
 [تمرين TT-02: جهاز غريب في محطة تحويل](../tabletop/TT-02-electricity-substation.ar.md)
+
+</div>
