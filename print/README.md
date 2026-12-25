@@ -2,7 +2,7 @@
 
 [العربية](README.ar.md)
 
-Two ready-to-print PDF files, A4, about 48 pages each:
+Two ready-to-print PDF files, A4, about 50 pages each:
 
 | File | Language |
 |---|---|
@@ -26,4 +26,5 @@ The PDFs are built from the Markdown pages by [scripts/build_print.py](../script
 ```bash
 pip install markdown weasyprint
 python3 scripts/build_print.py
+python3 scripts/check_pdf_margins.py   # fails if any text touches a page edge
 ```

@@ -56,6 +56,10 @@ jobs:
           pip install markdown weasyprint
       - name: Build the PDFs
         run: python3 scripts/build_print.py --no-images --out build-print
+      - name: Check that no text touches a page edge
+        run: |
+          python3 scripts/check_pdf_margins.py build-print/*.pdf
+          python3 scripts/check_pdf_margins.py print/*.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: print-packs

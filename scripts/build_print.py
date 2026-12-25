@@ -78,7 +78,7 @@ TEXT = {
 }
 
 CSS = """
-@page { size: A4; margin: 16mm 15mm 18mm 15mm;
+@page { size: A4; margin: 16mm 15mm 24mm 15mm;
   @bottom-center { content: counter(page); font-size: 8.5pt; color: #666; }
   @bottom-left { content: string(pagetitle); font-size: 8pt; color: #888; }
 }

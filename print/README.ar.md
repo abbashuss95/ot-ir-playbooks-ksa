@@ -4,7 +4,7 @@
 
 [English](README.md)
 
-ملفين PDF جاهزين للطباعة، مقاس A4، كل واحد حوالي ٤٨ صفحة:
+ملفين PDF جاهزين للطباعة، مقاس A4، كل واحد حوالي ٥٠ صفحة:
 
 | الملف | اللغة |
 |---|---|
@@ -28,6 +28,9 @@
 ```bash
 pip install markdown weasyprint
 python3 scripts/build_print.py
+python3 scripts/check_pdf_margins.py
 ```
+
+أداة check_pdf_margins.py تتأكد إن ما فيه نص لاصق في حافة الصفحة أو مقصوص، وتشتغل تلقائيًا مع كل تحديث.
 
 </div>

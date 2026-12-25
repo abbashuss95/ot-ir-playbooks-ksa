@@ -23,7 +23,7 @@
 
 ## Start in 2 minutes (no install)
 
-1. **Download the print pack:** [English PDF](print/ot-ir-playbooks-ksa-en.pdf) or [Arabic PDF](print/ot-ir-playbooks-ksa-ar.pdf). On the file page, click the download button. Each pack has about 48 A4 pages: the guides, six playbooks, sector pages, three exercises, the templates and filled examples.
+1. **Download the print pack:** [English PDF](print/ot-ir-playbooks-ksa-en.pdf) or [Arabic PDF](print/ot-ir-playbooks-ksa-ar.pdf). On the file page, click the download button. Each pack has about 50 A4 pages: the guides, six playbooks, sector pages, three exercises, the templates and filled examples.
 2. **Read two pages:** [the basics](start-here/01-ot-ir-basics.md) and [the golden rules](start-here/02-golden-rules.md). Together they take about 10 minutes.
 3. **Print the playbooks that fit your site** and keep them in the control room.
 

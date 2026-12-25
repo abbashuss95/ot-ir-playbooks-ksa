@@ -5,6 +5,7 @@
 - Easier to read on a phone: the severity levels, the NCA sources, the tabletop list, the site plan and the preview images no longer use wide tables.
 - Arabic pages display right to left on GitHub.
 - Clearer diagrams: the five steps side by side, and a one-question playbook chooser.
+- Print packs: larger bottom margin so the page footer stays clear of the paper edge, and a new check (`scripts/check_pdf_margins.py`, run in CI) that fails if any text comes within 8 mm of a page edge.
 
 ## 0.2.0 (2026-12-25)
 
