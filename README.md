@@ -51,38 +51,36 @@ This repository gives you:
 Every playbook follows the same path. Safety comes first, and operations agrees to every step that touches the process.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260}}}%%
 flowchart TD
-    A["Something looks wrong<br/>alert, operator or vendor"] --> B{"Is anyone in danger?"}
+    A["Something looks wrong: an alert, an operator or a vendor"] --> B{"Is anyone in danger?"}
     B -- "Yes" --> C["Site emergency procedure first"]
-    B -- "No" --> D["Tell the shift supervisor<br/>and the incident lead"]
+    B -- "No" --> D["Tell the shift supervisor and the incident lead"]
     C --> D
-    D --> E["Pick the playbook<br/>and set the severity"]
-    E --> F["1. Detect and confirm"]
-    F --> G["2. Contain<br/>only with operations' agreement"]
-    G --> H["3. Report<br/>management, NCA, others"]
-    H --> I["4. Eradicate and recover<br/>clean backups, restore order"]
-    I --> J["5. After the incident<br/>lessons learned, actions"]
-    J -. "update plans and drills" .-> E
+    D --> E["Pick the playbook and set the severity"]
+    E --> S
+    subgraph S["The five steps of every playbook"]
+        direction LR
+        F["1 Detect and confirm"] --> G["2 Contain, with operations' agreement"] --> H["3 Report"] --> I["4 Eradicate and recover"] --> J["5 After the incident"]
+    end
+    S -. "lessons update the plans and drills" .-> E
 ```
 
 ## Which playbook do I need?
 
 ```mermaid
-flowchart TD
-    S["What do you see?"] --> Q0{"A safety system trips or changes<br/>without a process reason?"}
-    Q0 -- "Yes" --> P5["PB-05 Safety system"]
-    Q0 -- "No" --> Q1{"Screens locked, ransom note,<br/>many machines failing?"}
-    Q1 -- "Yes" --> P1["PB-01 Ransomware"]
-    Q1 -- "No" --> Q2{"Equipment moves by itself,<br/>logic or setpoints changed?"}
-    Q2 -- "Yes" --> P2["PB-02 PLC change"]
-    Q2 -- "No" --> Q3{"A remote session<br/>nobody asked for?"}
-    Q3 -- "Yes" --> P4["PB-04 Remote access"]
-    Q3 -- "No" --> Q4{"A new device<br/>on the network?"}
-    Q4 -- "Yes" --> P3["PB-03 Unknown device"]
-    Q4 -- "No" --> Q5{"Antivirus flags<br/>a USB stick?"}
-    Q5 -- "Yes" --> P6["PB-06 Removable media"]
-    Q5 -- "No" --> PX["Use PB-01's five steps<br/>and call the incident lead"]
+flowchart LR
+    S(["What do you see?"])
+    S -- "A safety system trips or changes for no process reason" --> P5["PB-05 Safety system"]
+    S -- "Screens locked, ransom note, many machines failing" --> P1["PB-01 Ransomware"]
+    S -- "Equipment moves by itself, logic or setpoints changed" --> P2["PB-02 PLC change"]
+    S -- "A remote session nobody asked for" --> P4["PB-04 Remote access"]
+    S -- "A new device on the network" --> P3["PB-03 Unknown device"]
+    S -- "Antivirus flags a USB stick" --> P6["PB-06 Removable media"]
+    S -- "Something else" --> PX["PB-01's five steps, and call the incident lead"]
 ```
+
+If more than one fits, start with the one nearest the top: a safety system always comes first.
 
 ## The six playbooks
 
