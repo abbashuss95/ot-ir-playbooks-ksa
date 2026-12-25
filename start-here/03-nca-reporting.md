@@ -34,6 +34,24 @@ These are the channels listed on NCA pages on 25 December 2026. **Confirm them o
 | [Haseen portal: Case Management for Cybersecurity Information Sharing](https://nca.gov.sa/en/services/case-management-for-cybersecurity-information-sharing/) | Receives NCA alerts and lets entities share investigation details and file incident reports. Needs the information sharing service on Haseen. |
 | [NCA RFC 2350 profile](https://cdn.nca.gov.sa/api/files/public/upload/fda09a96-5810-447b-b849-d1672e35b814_RFC-2350---NCA.pdf) (version 5.0, September 2024) | Lists a 24/7 phone line, 800-124-9996, a Haseen web form, and asks that sensitive messages be encrypted with the NCA's PGP key. |
 
+```mermaid
+sequenceDiagram
+    participant Site as Shift and OT team
+    participant Lead as Incident lead
+    participant Head as Head of cybersecurity
+    participant Mgmt as Management
+    participant NCA as NCA
+    Site->>Lead: Something is wrong (when, what, where)
+    Lead->>Head: Confirmed incident and severity
+    Head->>Mgmt: Ask approval to report
+    Mgmt-->>Head: Approved
+    Head->>NCA: Report through the agreed channel
+    NCA-->>Head: Reference number and follow-up
+    Head->>NCA: Updates, indicators, final report
+```
+
+This is a typical flow. Your own procedure decides who reports and how fast.
+
 **Before an incident**, check that your organization is registered on Haseen, who holds the account, and who is allowed to report on the organization's behalf. Usually that is the head of the cybersecurity department, with management approval.
 
 ## What to have ready when you report

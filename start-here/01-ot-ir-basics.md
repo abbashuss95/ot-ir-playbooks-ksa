@@ -17,6 +17,11 @@ That changes how you respond. In IT you might unplug an infected laptop at once.
 
 ## The four phases (the same as IT, with OT care)
 
+```mermaid
+flowchart LR
+    P["Prepare"] --> D["Detect and analyze"] --> C["Contain, eradicate, recover"] --> L["Learn"] --> P
+```
+
 | Phase | In plain words | OT twist |
 |---|---|---|
 | **Prepare** | Have a plan, contacts, backups and training before anything happens. | Keep offline backups of PLC logic and HMI projects. Know who can stop the process safely. |

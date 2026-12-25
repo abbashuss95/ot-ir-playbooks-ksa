@@ -25,7 +25,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CONTENT_DIRS = ["start-here", "playbooks", "sectors", "tabletop", "templates"]
+CONTENT_DIRS = ["start-here", "playbooks", "sectors", "tabletop", "templates", "examples", "print"]
 PAIRED_ROOT_FILES = ["README.md"]
 MAP_FILE = ROOT / "mapping" / "control-map.md"
 

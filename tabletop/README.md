@@ -14,6 +14,11 @@ A tabletop exercise is a meeting where the team talks through an incident step b
 
 ## How to run it
 
+```mermaid
+flowchart LR
+    A["Rules<br/>5 min"] --> B["Setup<br/>5 min"] --> C["Injects and questions<br/>60 min"] --> D["Wrap-up and scorecard<br/>15 min"] --> E["Actions with owners<br/>after the session"]
+```
+
 1. **5 minutes:** the facilitator explains the rules: it is a safe space, there are no wrong answers, and the goal is to find gaps, not to blame people.
 2. **5 minutes:** read the scenario setup aloud.
 3. **60 minutes:** give each inject in order. After each one, ask its questions and let the team answer. Write down decisions, who made them, and any gap ("we don't know who has the firewall password").

@@ -1,0 +1,28 @@
+name: Correction / تصحيح
+description: Something is wrong, unclear or out of date. / فيه شي غلط أو مو واضح أو قديم.
+labels: [correction]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page? / أي صفحة؟
+      placeholder: playbooks/PB-02-unauthorized-plc-change.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say? / وش الغلط، ووش المفروض يكون؟
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source, if any (for NCA facts, a link to the official document) / المصدر لو فيه
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send / قبل ما ترسل
+      options:
+        - label: I have not included any real company's internal details, IP addresses or incident information. / ما حطيت أي تفاصيل داخلية لشركة حقيقية أو عناوين IP أو معلومات حوادث.
+          required: true

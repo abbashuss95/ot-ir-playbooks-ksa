@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 (2026-12-25)
+
+- Print packs: ready-to-print PDFs in English and Arabic (47 A4 pages each), built by `scripts/build_print.py`.
+- Diagrams: response flow, "which playbook" decision tree, NCA reporting flow, incident phases and tabletop timeline (Mermaid, shown on GitHub).
+- Page previews in the README, taken from the print packs.
+- Filled examples: an incident log and an after action report from one run of tabletop TT-03.
+- README: step-by-step plan for using the playbooks at a site, and a "see the results" section.
+- Issue forms for corrections and new playbook ideas.
+- CI builds the print packs on every push.
+
 ## 0.1.0 (2026-12-25)
 
 First version.

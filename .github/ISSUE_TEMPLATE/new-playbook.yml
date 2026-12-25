@@ -1,0 +1,33 @@
+name: New playbook or scenario idea / فكرة دليل أو تمرين جديد
+description: Suggest an incident type or tabletop scenario to add. / اقترح نوع حادث أو تمرين نضيفه.
+labels: [idea]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Incident type or scenario / نوع الحادث أو التمرين
+      placeholder: Compromised wireless link at a remote well site
+    validations:
+      required: true
+  - type: dropdown
+    id: sector
+    attributes:
+      label: Sector / القطاع
+      options: [All / الكل, Oil and gas / النفط والغاز, Electricity / الكهرباء, Water / المياه]
+    validations:
+      required: true
+  - type: textarea
+    id: signs
+    attributes:
+      label: How would people notice it? / كيف ينتبهون له؟
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it worth a playbook? / ليش يستاهل دليل؟
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send / قبل ما ترسل
+      options:
+        - label: My idea is about responding, not about attack techniques, and has no real company details. / فكرتي عن الاستجابة مو طرق الهجوم، وما فيها تفاصيل شركة حقيقية.
+          required: true
